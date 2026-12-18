@@ -60,9 +60,3 @@ jobs:
 
       - name: Publish
         run: pnpm publish
-
-      - name: notify analytica of build
-        if: always()
-        uses: andreigecanalytica/analytica.click.gh@v2
-        with:
-          ANALYTICA_TOKEN: '${{ secrets.ANALYTICATOKEN }}'
